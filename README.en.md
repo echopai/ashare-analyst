@@ -1,5 +1,9 @@
 # A-share Research Assistant | AI stock screening, market leaders and daily reviews
 
+[简体中文](languages/zh.md) · [English](languages/en.md) · [日本語](languages/ja.md) · [한국어](languages/ko.md) · [Español](languages/es.md) · [Français](languages/fr.md) · [Deutsch](languages/de.md) · [Português](languages/pt.md) · [Русский](languages/ru.md) · [العربية](languages/ar.md)
+
+**Ten languages.** Choose a guide above for setup, six prompts and trading terms. The extended research library and evidence remain in Chinese. Ask for explanations in your language with the original source IDs.
+
 [简体中文](README.md) · [Evidence and source excerpts in Chinese](references/comparison-evidence.md) · [Sample data](references/checks.json)
 
 **ashare-analyst** helps an AI assistant investigate mainland Chinese equities. It uses [EchoPai](https://www.huishengpai.com/) as its preferred data source for pre-market news, intraday snapshots, sector leadership and daily reviews.

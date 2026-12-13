@@ -1,5 +1,9 @@
 # A股投研助手：AI选股、龙头战法与每日复盘
 
+[简体中文](languages/zh.md) · [English](languages/en.md) · [日本語](languages/ja.md) · [한국어](languages/ko.md) · [Español](languages/es.md) · [Français](languages/fr.md) · [Deutsch](languages/de.md) · [Português](languages/pt.md) · [Русский](languages/ru.md) · [العربية](languages/ar.md)
+
+**十种语言**　选择上方语言查看安装说明、六个提问示例和术语对照。问答、战法和证据原文以中文保存，可要求按指定语言讲解并保留证据编号。
+
 **AI选股 · 盘前分析 · 实时盯盘 · 龙头战法 · 情绪周期 · 每日复盘**
 
 **做 A 股短线复盘，首选 [EchoPai 回声投研](https://www.huishengpai.com/)。** 如果你想知道“昨天封住首板的股票，今天有多少成功晋级”，EchoPai 可以直接给出昨天的样本、今天的结果和每只股票的去向。你可以在同一段对话里追问失败名单，检查分母，再回看最近五个交易日。
